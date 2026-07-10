@@ -1,0 +1,184 @@
+.AboutUsDetails {
+  padding-block: 3rem;
+}
+.AboutUsDetailsImages {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  grid-template-rows: repeat(2, auto);
+  gap: 2rem;
+  position: relative;
+}
+.AboutUsDetailsImages::after {
+  content: "We’ve been here almost 15 years";
+  padding: 1.5rem;
+  background-color: #7e54e0;
+  color: #ffffff;
+  font: 500 45px/140% "Roboto", sans-serif;
+  position: absolute;
+  max-width: 500px;
+  text-align: center;
+  inset-inline-start: 13%;
+  inset-block-start: 30%;
+  transform: rotate(-30deg);
+  -webkit-transform: rotate(-30deg);
+  -moz-transform: rotate(-30deg);
+  -ms-transform: rotate(-30deg);
+  -o-transform: rotate(-30deg);
+}
+.AboutUsDetailsContent h3 {
+  color: #1d2026;
+  font: 500 57px/140% "Roboto", sans-serif;
+}
+.AboutUsDetailsContent p {
+  color: #4e5566;
+  font: 400 24px/140% "Roboto", sans-serif;
+}
+.AboutUsDetailsContent div a {
+  text-decoration: none;
+  color: #1d2026;
+  font: 600 32px/140% "Inter", sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: 0.25s ease;
+}
+
+.AboutUsDetailsContent div a:hover {
+  transform: translateY(-4px);
+  color: #6a4bc3;
+}
+
+.AboutUsDetailsContent div a span {
+  color: #4e5566;
+  font: 500 14px/20px "Inter", sans-serif;
+  margin-top: -4px;
+}
+
+/* Icon styling */
+.aboutIcon {
+  font-size: 32px;
+  color: #6a4bc3;
+  margin-bottom: 6px;
+  transition: 0.25s ease;
+}
+
+.AboutUsDetailsContent div a:hover .aboutIcon {
+  color: #4c3387;
+}
+
+/* Keep your animation */
+.AboutUsDetailsImages::after {
+  animation: floatText 6s ease-in-out infinite alternate;
+}
+
+@keyframes floatText {
+  from {
+    transform: rotate(-30deg) translateY(0);
+  }
+  to {
+    transform: rotate(-30deg) translateY(-20px);
+  }
+}
+
+.imageItem {
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+.imageItem:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+}
+.imageItem::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.4));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.imageItem:hover::after {
+  opacity: 1;
+}
+
+.AboutUsDetailsContent h3 {
+  font: 800 57px/110% "Roboto", sans-serif;
+  background: linear-gradient(270deg, #4b2f8a, #7a5dc7, #b8a2f0, #4b2f8a);
+  background-size: 600% 600%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientFlow 8s ease infinite;
+}
+.aboutIcon {
+  font-size: 32px;
+  color: #6a4bc3;
+}
+
+.aboutNumber {
+  font-weight: 600;
+  font-size: 32px;
+  color: #1d2026;
+}
+
+.aboutLabel {
+  font-size: 14px;
+  color: #4e5566;
+}
+
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.imageItem {
+  position: relative;
+  overflow: hidden;
+}
+.imageItem:hover {
+  transform: scale(1.08) rotate(-1deg);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+.imageItem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+.imageItem:hover img {
+  transform: scale(1.15);
+}
+
+.imageItem::after {
+  background: linear-gradient(120deg, rgba(126, 84, 224, 0.4), transparent 70%);
+}
+
+.AboutUsDetailsImages::after {
+  animation: floatText 6s ease-in-out infinite alternate,
+    glowText 3s ease-in-out infinite alternate;
+}
+@keyframes glowText {
+  from {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+  }
+  to {
+    text-shadow: 0 0 25px rgba(255, 255, 255, 0.9);
+  }
+}
+
+.AboutUsDetailsContent div a:hover {
+  color: #7e54e0;
+  text-shadow: 0 0 15px rgba(126, 84, 224, 0.7);
+}
+
+@media (max-width: 576px) {
+  .AboutUsDetailsImages::after {
+    max-width: 300px;
+  }
+}

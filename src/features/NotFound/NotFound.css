@@ -1,0 +1,11 @@
+.NotFound button a{
+    text-decoration: none;
+    color: #FFFFFF;
+    
+}
+.goBack{
+    background-color: #6341af;
+}
+.goBack:hover{
+    background-color: #4a327e;
+}

@@ -1,0 +1,78 @@
+.ContactUsSection {
+  background: #f9f9fb;
+  border-radius: 24px;
+  padding: 3rem 2rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.contactUs {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.contactUs h3 {
+  color: #6544b0;
+  font: 600 42px/120% "Roboto", sans-serif;
+  margin-bottom: 1rem;
+}
+
+.contactUs p {
+  color: #5c5c5c;
+  font: 400 16px/150% "Roboto", sans-serif;
+  margin-bottom: 1.5rem;
+}
+
+.contactUs input,
+.contactUs textarea {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  font: 400 15px/140% "Roboto", sans-serif;
+  transition: all 0.3s ease;
+}
+
+.contactUs input:focus,
+.contactUs textarea:focus {
+  outline: none;
+  border-color: #7e54e0;
+  box-shadow: 0 0 8px rgba(126, 84, 224, 0.3);
+}
+
+.contactUs input::placeholder,
+.contactUs textarea::placeholder {
+  color: #888;
+  font: 400 14px/140% "Roboto", sans-serif;
+}
+
+.contactUs button {
+  padding: 1rem;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #7e54e0, #4c3387);
+  color: #fff;
+  font: 600 16px/140% "Roboto", sans-serif;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.contactUs button:hover {
+  background: linear-gradient(135deg, #4c3387, #7e54e0);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(126, 84, 224, 0.25);
+}
+
+.ContactUsSection img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.4s ease;
+}
+
+.ContactUsSection img:hover {
+  transform: scale(1.03);
+}
+
+
+

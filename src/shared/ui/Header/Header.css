@@ -1,0 +1,246 @@
+header {
+  background-color: #6341af;
+  padding: 1rem;
+ 
+}
+
+.navList {
+  list-style-type: none;
+  margin: 0;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+.navList li a {
+  text-decoration: none;
+  color: #ffffff;
+  font: 500 1rem/140% "Roboto", sans-serif;
+  transition: all 0.3s ease;
+}
+.navList li a:hover {
+  color: #d3c3c3;
+}
+.navList li a.active {
+  font-weight: bold;
+  font: 500 1.5rem/140% "Roboto", sans-serif;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+  transform: scale(1.2);
+}
+.form-select {
+  width: auto;
+  background: transparent;
+  color: #ffffff;
+  border: none;
+  padding: 0.1rem;
+}
+.form-select option {
+  color: #242424;
+}
+
+.signUp {
+  padding: 0.5rem 1.7rem;
+  border: 1px solid #ffffff;
+  border-radius: 14px;
+  -webkit-border-radius: 14px;
+  -moz-border-radius: 14px;
+  -ms-border-radius: 14px;
+  -o-border-radius: 14px;
+  color: #ffffff;
+  font: 500 1rem/140% "Roboto", sans-serif;
+  text-decoration: none;
+}
+.menuBtn {
+  font-size: 1.5rem;
+  color: #ffffff !important;
+}
+.creatAccount {
+  padding: 0.5rem 1.7rem;
+  border: 1px solid #ffffff;
+  border-radius: 14px;
+  -webkit-border-radius: 14px;
+  -moz-border-radius: 14px;
+  -ms-border-radius: 14px;
+  -o-border-radius: 14px;
+  color: #242424;
+  background-color: #ffffff;
+  font: 500 1rem/140% "Roboto", sans-serif;
+  text-decoration: none;
+}
+/* Wrapper */
+.mobileMenuWrapper {
+  width: 100%;
+  padding: 1.5rem 0;
+  display: flex;
+  justify-content: center;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Main menu container */
+.mobileMenu {
+  width: 90%;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 1.5rem;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Header (Sign in / Greeting) */
+.mobileMenuHeader {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.rounded-circle {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+.userGreeting {
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.menuBtn {
+  padding: 0.5rem 1.2rem;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.signInBtn {
+  background: #ffffff;
+  color: #6341af;
+}
+
+.signInBtn:hover {
+  background: #e8e0ff;
+}
+
+.createBtn {
+  background: #6341af;
+  color: #ffffff;
+}
+
+.createBtn:hover {
+  background: #4b2f8a;
+}
+
+.mobileMenu li a {
+  display: block;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #ffffff;
+  font: 500 1rem/140% "Roboto", sans-serif;
+  transition: 0.25s ease;
+}
+.menuBtn.signInBtn {
+  background: #6341af;
+  color: #ffffff;
+}
+.mobileMenu li a:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateX(6px);
+}
+
+.mobileMenu li a.active {
+  background: #6341af;
+  color: #ffffff;
+  font: 600 1rem/140% "Roboto", sans-serif;
+  box-shadow: 0 0 12px rgba(99, 65, 175, 0.6);
+  transform: translateX(6px);
+}
+.nameProfile {
+  color: #ffffff;
+  font: 500 1rem/140% "Roboto", sans-serif;
+}
+
+.custom-select__control {
+  min-height: 32px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid #6a4bc3;
+  background-color: #6a4bc3;
+  color: #fff;
+  box-shadow: none;
+}
+
+.custom-select__control:hover {
+  border-color: #4c3387;
+}
+
+.custom-select__option {
+  font-size: 13px;
+  padding: 6px 15px;
+  cursor: pointer;
+  background-color: #6a4bc3;
+  color: #fff;
+}
+
+.custom-select__option--is-focused {
+  background-color: #4c3387;
+  color: #fff;
+}
+
+.custom-select__option--is-selected {
+  background-color: #6a4bc3;
+  color: #fff;
+}
+
+.custom-select__placeholder {
+  color: #fff;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+@keyframes fadeInMenu {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 576px) {
+  .col-sm-2 {
+    width: 16%;
+  }
+  .col-sm-10 {
+    width: 80%;
+  }
+  .signUp {
+    padding-inline: 1rem;
+  }
+  .creatAccount {
+    padding-inline: 1rem;
+  }
+}
+@media (min-width: 993px) and (max-width: 1199px) {
+  .signUp {
+    padding-inline: 0.5rem;
+  }
+  .creatAccount {
+    padding-inline: 1rem;
+  }
+}

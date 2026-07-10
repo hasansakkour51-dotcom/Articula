@@ -1,0 +1,208 @@
+.editInput:focus,
+.form-control:focus {
+  border-color: #6341AF;
+  box-shadow: 0 0 12px rgba(106, 75, 195, 0.35);
+  outline: none;
+  transition: 0.25s ease !important;
+  -webkit-transition: 0.25s ease !important;
+  -moz-transition: 0.25s ease !important;
+  -ms-transition: 0.25s ease !important;
+  -o-transition: 0.25s ease !important;
+  background-color: rgba(106, 75, 195, 0.05) !important;
+}
+img:hover {
+  transform: scale(1.03);
+  transition: 0.3s ease;
+}
+
+.editInput::placeholder,
+.form-control::placeholder {
+  transition: 0.2s ease !important;
+  -webkit-transition: 0.2s ease !important;
+  -moz-transition: 0.2s ease !important;
+  -ms-transition: 0.2s ease !important;
+  -o-transition: 0.2s ease !important;
+}
+
+.editInput:focus::placeholder,
+.form-control:focus::placeholder {
+  transform: translateY(-3px) !important;
+  opacity: 0.6;
+  -webkit-transform: translateY(-3px) !important;
+  -moz-transform: translateY(-3px) !important;
+  -ms-transform: translateY(-3px) !important;
+  -o-transform: translateY(-3px) !important;
+}
+
+
+.swiper-pagination-bullet {
+  background: #D9D9D9!important;       
+  opacity: 1 !important;
+  width: 16px !important;
+  height: 16px !important;
+  margin: -0.3rem 6px !important;
+  transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  background: #6341AF !important;     
+  opacity: 1;
+  width: 16px !important;
+  height: 16px !important;
+  box-shadow: 0 0 8px rgba(99,65,175,0.8); 
+}
+.spinner {
+  width: 65px;
+  height: 65px;
+  border: 5px solid #e9e3ff;
+  border-top-color: #6341af;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  -webkit-animation: spin 0.8s linear infinite;
+}
+
+.loaderText {
+  margin-top: 1rem;
+  font:600 24px/140% 'Roboto', sans-serif;
+  color: #6341af; 
+  letter-spacing: 1px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.loaderWrapper {
+  position: fixed;       
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;         
+  justify-content: center;
+  align-items: center;
+  background: rgba(255,255,255,0.4); 
+  backdrop-filter: blur(9px);        
+  -webkit-backdrop-filter: blur(9px);
+  z-index: 9999;         
+}
+.skeleton-text {
+  height: 14px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.skeleton-title {
+  height: 22px;
+  width: 60%;
+  margin: 12px auto;
+}
+
+.skeleton-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: auto;
+}
+
+.skeleton-row {
+  height: 18px;
+  width: 80%;
+  margin: 10px auto;
+}
+.skeleton-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  backdrop-filter: blur(6px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+}
+
+.skeleton-avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin: auto;
+}
+
+.skeleton-line {
+  height: 14px;
+  border-radius: 6px;
+}
+
+.skeleton-line.short {
+  width: 40%;
+  margin: auto;
+}
+
+.skeleton-line.medium {
+  width: 60%;
+  margin: auto;
+}
+
+.skeleton-line.full {
+  width: 100%;
+}
+
+  @media (max-width: 480px) {
+    body {
+      font-size: 0.875rem;
+    }
+    h1 { font-size: 1.5rem !important; }
+    h2 { font-size: 1.25rem !important; }
+    h3 { font-size: 1.125rem !important; }
+    h4 { font-size: 1.25rem !important; }
+    h5 { font-size: 1.25rem !important; }
+    p  { font-size: 0.875rem !important; }
+  }
+  .swiper-pagination-bullet {
+    margin-block-start: 2rem !important;
+  }
+  .container-fluid{
+    padding-inline-start: 0rem !important;
+  }
+ .skeleton-grid{
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+ }
+  
+  @media (min-width: 481px) and (max-width: 768px) {
+    body {
+      font-size: 1rem ;
+    }
+    h1 { font-size: 1.75rem !important; }
+    h2 { font-size: 1.5rem !important; }
+    h3 { font-size: 1.25rem !important; }
+    h4 { font-size: 1.25rem !important; }
+    h5 { font-size: 1.25rem !important; }
+    p  { font-size: 1rem !important; }
+   
+  }
+  .skeleton-grid{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr) !important;
+   }
+  
+  @media (min-width: 769px) and (max-width: 1200px) {
+    body {
+      font-size: 1.125rem ;
+    }
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.75rem; }
+    h3 { font-size: 1.5rem; }
+    h4 { font-size: 1.25rem !important; }
+    h5 { font-size: 1.25rem !important; }
+    p  { font-size: 1.125rem; }
+    .skeleton-grid{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr) !important;
+     }
+  }
+  
+
+ 

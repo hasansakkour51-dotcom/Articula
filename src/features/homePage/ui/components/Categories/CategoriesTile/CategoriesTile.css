@@ -1,0 +1,58 @@
+/* الجزء السفلي للكارد */
+.bottomTile {
+    padding: 3rem 2rem 2rem; /* زودنا المسافة من فوق حتى ما تتداخل الصورة مع النص */
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    transition: all 0.35s ease;
+    width: 100%;
+    max-width: 340px;
+    background: #ffffff;
+  }
+  
+  .bottomTile:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 36px rgba(0,0,0,0.12);
+  }
+  
+  /* العنوان */
+  .bottomTile h3 {
+    color: #1D2026;
+    font: 500 1.8rem/140% 'Roboto', sans-serif;
+    margin-bottom: 0.8rem;
+    transition: color 0.3s ease;
+  }
+  
+  .bottomTile:hover h3 {
+    color: #6341af;
+  }
+  
+  /* الوصف */
+  .bottomTile p {
+    color: #4E5566;
+    font: 400 16px/160% 'Roboto', sans-serif;
+    max-width: 280px;
+    margin: 0 auto;
+    transition: opacity 0.3s ease;
+  }
+  
+  .bottomTile:hover p {
+    opacity: 0.9;
+  }
+  
+  /* الجزء العلوي للصورة */
+  .topTile {
+    margin-bottom: 1rem; /* خليها تفصل عن النص */
+    transform: none;     /* شيل التحريك حتى ما تنزل على النص */
+    display: flex;
+    justify-content: center;
+  }
+  
+  .topTile img {
+    display: block;
+    max-width: 120px; /* حجم مناسب للصورة */
+    height: auto;
+    border-radius: 12px; /* زوايا ناعمة */
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  }
+  

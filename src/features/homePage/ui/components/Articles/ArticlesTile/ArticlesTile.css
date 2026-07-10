@@ -1,0 +1,171 @@
+.Science a {
+  text-decoration: none;
+  padding: 0.5rem 1.5rem;
+  color: #7e54e0;
+  font: 400 22px/140% "Roboto", sans-serif;
+  border-radius: 17px;
+  -webkit-border-radius: 17px;
+  -moz-border-radius: 17px;
+  -ms-border-radius: 17px;
+  -o-border-radius: 17px;
+}
+.ArticlesTile {
+  background-color: #ffffff;
+  border-radius: 22px;
+  -webkit-border-radius: 22px;
+  -moz-border-radius: 22px;
+  -ms-border-radius: 22px;
+  -o-border-radius: 22px;
+  padding-inline: 0.1rem;
+}
+.ArticlesTile div img {
+  max-width: 100%;
+  border-radius: 22px;
+  -webkit-border-radius: 22px;
+  -moz-border-radius: 22px;
+  -ms-border-radius: 22px;
+  -o-border-radius: 22px;
+}
+.img img {
+  height: 100%;
+  width: 100%;
+}
+.img {
+  width: 100%;
+  height: 248px;
+}
+.cardTitle {
+  color: #1d2026;
+  font: 500 24px/140% "Roboto", sans-serif;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden ;
+  text-overflow: ellipsis;
+  white-space: normal ;
+
+  max-width: 100px; 
+}
+
+.nameArticle {
+  text-decoration: none;
+  color: #000000;
+  font: 400 22px/140% "Roboto", sans-serif;
+}
+p {
+  margin: 0;
+}
+img {
+  max-width: 100%;
+}
+.viewDetails {
+  color: white;
+  background-color: #7e54e0;
+}
+.viewDetails:hover {
+  color: white;
+  background-color: #7e54e0;
+}
+.viewDetails:active {
+  color: white;
+  background-color: #7e54e0;
+}
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -40%);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+.actionIcon {
+  position: absolute;
+  color: white;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 2%;
+  right: 5%;
+  z-index: 1;
+  background-color: #36343a;
+  border-radius: 50%;
+  backdrop-filter: blur(6px); /* blur whatever is behind */
+  -webkit-backdrop-filter: blur(6px); /* Safari support */
+}
+/* Blur the entire tile */
+.blurred {
+  filter: blur(10px);
+  transition: filter 0.3s ease;
+  -webkit-filter: blur(10px);
+  -webkit-transition: filter 0.3s ease;
+  -moz-transition: filter 0.3s ease;
+  -ms-transition: filter 0.3s ease;
+  -o-transition: filter 0.3s ease;
+}
+
+/* Overlay buttons centered on the whole tile */
+.ArticlesTileWrapper {
+  position: relative;
+}
+
+.overlay-buttons {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 20;
+  animation: fadeSlideIn 0.4s ease-in-out;
+  -webkit-animation: fadeSlideIn 0.4s ease-in-out;
+}
+
+.editBtn {
+  height: 40px;
+  width: 150px;
+
+  background-color: #7e54e0;
+  color: white;
+}
+.editBtn:hover {
+  height: 40px;
+  width: 150px;
+  background-color: #7e54e0;
+  color: white;
+}
+.deleteBtn {
+  height: 40px;
+  width: 150px;
+  background-color: rgb(206, 68, 68);
+  color: white;
+}
+.deleteBtn:hover {
+  height: 40px;
+  width: 150px;
+  background-color: rgb(220, 83, 83);
+  color: white;
+}
+.imgWrapper {
+  width: 100%;
+  height: 180px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #f3f3f3;
+}
+
+.imgWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+@media (max-width: 600px) {
+  
+  .sort-select {
+    margin-block-start: 2rem;
+  }
+}

@@ -1,0 +1,129 @@
+/* القسم الرئيسي */
+.BannerJobs {
+    background: #f9f9fb;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  
+  /* النصوص */
+  .BannerJobsContent h1 {
+    color: #1f1f1f;
+    font: 700 36px/120% 'Roboto', sans-serif;
+    margin-bottom: 12px;
+  }
+  
+  .BannerJobsContent p {
+    color: #555;
+    font: 400 20px/150% 'Roboto', sans-serif;
+    max-width: 520px;
+  }
+  
+  /* زر العرض */
+  .BannerJobsContent a {
+    text-decoration: none;
+    padding: 0.9rem 1.2rem;
+    border: 2px solid #6a4bc3;
+    border-radius: 12px;
+    color: #6a4bc3;
+    font: 500 16px/140% 'Roboto', sans-serif;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .BannerJobsContent a:hover {
+    color: #fff;
+    background-color: #6a4bc3;
+    box-shadow: 0 6px 18px rgba(106, 75, 195, 0.25);
+    transform: translateY(-2px);
+  }
+  
+  /* الصورة */
+  .BannerJobsImg {
+    text-align: center;
+  }
+  
+  .BannerJobsImg img {
+    max-width: 100%;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.4s ease;
+  }
+  
+  .BannerJobsImg img:hover {
+    transform: scale(1.03);
+  }
+  
+  /* Swiper pagination */
+  .swiper-pagination-bullet {
+    background: #aaa !important;
+    opacity: 0.6;
+    transition: all 0.3s ease;
+  }
+  
+  .swiper-pagination-bullet-active {
+    background: #6a4bc3 !important;
+    opacity: 1;
+    transform: scale(1.2);
+  }
+  
+  
+  /* Responsive */
+  @media (max-width: 576px) {
+    .BannerJobsContent {
+      padding-inline: 1rem;
+      text-align: center;
+    }
+  
+    .BannerJobsContent h1 {
+      font-size: 32px;
+      line-height: 38px;
+    }
+  
+    .BannerJobsContent p {
+      font-size: 16px;
+    }
+  
+    .BannerJobsContent a {
+      max-width: 70%;
+      margin: 0 auto;
+      justify-content: center;
+    }
+  
+    .BannerJobsImg {
+      margin-top: 20px;
+    }
+  }
+  
+  @media (min-width: 576px) and (max-width: 768px) {
+    .BannerJobsContent {
+      padding-block-end: 3rem;
+      text-align: center;
+    }
+  }
+  
+  @media (min-width: 768px) and (max-width: 992px) {
+    .BannerJobsContent {
+      padding-block-end: 2rem;
+    }
+  }
+  
+@media (max-width:576px) {
+    .BannerJobsContent{
+        padding-inline: 1rem;
+    }
+    .BannerJobsContent a{
+        max-width: 50%;
+    }
+}
+@media (min-width:576px) and (max-width:768px){
+    .BannerJobsContent{
+        padding-block-end: 4rem;
+    }
+}
+@media (min-width:768px) and (max-width:992px){
+    .BannerJobsContent{
+        padding-block-end:3rem;
+    }
+}

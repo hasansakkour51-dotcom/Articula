@@ -1,0 +1,114 @@
+/* القسم الرئيسي */
+.joinUs {
+    background-color: #F3EFFE;
+    padding-block: 4rem;
+  }
+  
+  /* المحتوى */
+  .joinUsContent h2 {
+    color: #1D2026;
+    font: 600 42px/140% 'Roboto', sans-serif;
+    margin-bottom: 1.2rem;
+  }
+  
+  .joinUsContent p {
+    color: #4E5566;
+    font: 400 20px/160% 'Roboto', sans-serif;
+    max-width: 600px;
+  }
+  
+  /* التايلز Parent */
+  .joinUsTilesParent {
+    margin-block-start: 3rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+  
+  /* صورة Join Us */
+  .joinImg {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+  
+  .joinImg:hover {
+    transform: scale(1.02);
+    box-shadow: 0 14px 40px rgba(0,0,0,0.15);
+  }
+  
+  /* Overlay خفيف فوق الصورة */
+  .joinImg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.25);
+    z-index: 1;
+  }
+  
+  /* زر Join Us */
+  .joinImg a {
+    position: relative;
+    z-index: 2;
+    text-decoration: none;
+    color: #fff;
+    font: 700 32px/140% 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #7E54E0, #4C3387);
+    padding: 0.6rem 1.8rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+  }
+  
+  .joinImg a:hover {
+    background: linear-gradient(135deg, #4C3387, #7E54E0);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(126,84,224,0.35);
+  }
+  .joinImg {
+    position: relative;
+    overflow: hidden;
+    animation: fadeZoom 1.5s ease forwards;
+  }
+  
+  @keyframes fadeZoom {
+    0% {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  .joinImg a {
+    animation: textReveal 1.2s ease forwards 0.8s;
+  }
+  
+  @keyframes textReveal {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+@media (min-width:577px) and (max-width: 768px) {
+    .joinUsTilesParent{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 576px) {
+    .joinUsTilesParent{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .joinImg{
+        margin-block-start: 1rem;
+    }
+}

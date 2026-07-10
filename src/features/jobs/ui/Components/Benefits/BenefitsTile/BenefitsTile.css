@@ -1,0 +1,51 @@
+.benefitsTile {
+    padding: 2rem;
+    border-radius: 32px;
+    text-align: center;
+    background: #ffffff;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    transition: all 0.35s ease;
+    cursor: pointer;
+  }
+  
+  .benefitsTile:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.12);
+  }
+  
+  /* الصورة */
+  .benefitsTile img {
+    max-width: 90px;
+    margin-bottom: 1rem;
+    transition: transform 0.4s ease;
+  }
+  
+  .benefitsTile:hover img {
+    transform: scale(1.1);
+  }
+  
+  /* العنوان */
+  .benefitsTile h4 {
+    color: #1D2026;
+    font: 700 22px/140% 'Roboto', sans-serif;
+    margin-bottom: 0.5rem;
+    transition: color 0.3s ease;
+  }
+  
+  .benefitsTile:hover h4 {
+    color: #6341af; /* بنفسجي أنيق عند الـ hover */
+  }
+  
+  /* الوصف */
+  .benefitsTile p {
+    color: #4E6E62;
+    font: 400 15px/160% 'Roboto', sans-serif;
+    max-width: 280px;
+    margin: 0 auto;
+    transition: opacity 0.3s ease;
+  }
+  
+  .benefitsTile:hover p {
+    opacity: 0.9;
+  }
+  

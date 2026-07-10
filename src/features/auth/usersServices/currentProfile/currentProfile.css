@@ -1,0 +1,330 @@
+.profileWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 85vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #ece9ff, #f7f7ff);
+  animation: fadeIn 0.6s ease;
+}
+
+.profileCard {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(14px);
+  padding: 35px;
+  width: 500px;
+  border-radius: 22px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  transition: 0.3s ease;
+  animation: slideUp 0.6s ease;
+  -webkit-transition: 0.3s ease;
+  -moz-transition: 0.3s ease;
+  -ms-transition: 0.3s ease;
+  -o-transition: 0.3s ease;
+}
+.profileCard h2 {
+  font: 700 22px/140% "Roboto", sans-serif;
+  color: var(--text);
+  letter-spacing: 0.3px;
+  margin-bottom: 10px;
+  position: relative;
+  display: inline-block;
+}
+.profileCard h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: #6a4bc3;
+  border-radius: 4px;
+}
+.profileCard:hover {
+  transform: translateY(-6px);
+}
+
+.profileImageWrapper {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 20px auto;
+}
+
+.profileImage,
+.profilePlaceholder {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profileImage {
+  object-fit: cover;
+}
+
+.profileImage:hover,
+.profilePlaceholder:hover {
+  transform: scale(1.04);
+}
+
+.profilePlaceholder {
+  background: linear-gradient(135deg, #e0e0e0, #cfcfcf);
+  color: #6a4bc3;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.placeholderIcon {
+  font-size: 48px;
+}
+
+.uploadButton {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  background: linear-gradient(135deg, #6a4bc3, #8d6bff);
+  color: #fff;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 22px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  border: 3px solid #fff;
+  transition: 0.25s ease;
+  box-shadow: 0 4px 12px rgba(106, 75, 195, 0.4);
+}
+
+.uploadButton:hover {
+  background: linear-gradient(135deg, #5839b0, #7a5aff);
+  transform: scale(1.12);
+}
+
+.uploadButton input {
+  display: none;
+}
+
+.profileName {
+  font-size: 26px;
+  font-weight: 800;
+  color: #2b2b2b;
+  margin-bottom: 4px;
+}
+
+/* Username */
+.profileUsername {
+  font-size: 15px;
+  color: #6a4bc3;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.infoContainer {
+  margin-top: 18px;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.55);
+  padding: 18px 22px;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(13px);
+  animation: fadeIn 0.6s ease;
+}
+
+.infoRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.infoRow:last-child {
+  border-bottom: none;
+}
+
+/* Label */
+.infoLabel {
+  font-weight: 700;
+  color: #444;
+  font-size: 15px;
+}
+
+/* Value */
+.infoValue {
+  font-size: 15px;
+  color: #555;
+  font-weight: 500;
+  max-width: 250px;
+  text-align: right;
+  word-break: break-word;
+}
+
+.editFormContainer {
+  margin-top: 18px;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(13px);
+  animation: fadeIn 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.EditProfileTitle {
+  font: 700 22px/140% "Roboto", sans-serif;
+  display: inline-block;
+  position: relative;
+}
+.EditProfileTitle::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 30%;
+  height: 2px;
+  background: #6a4bc3;
+  border-radius: 4px;
+}
+
+.editInput {
+  height: 45px;
+  border-radius: 10px;
+  border: 1px solid #6a4bc3;
+  padding-left: 12px;
+  font-size: 15px;
+  transition: 0.25s ease;
+}
+
+.editInput:focus {
+  border-color: #6a4bc3;
+  box-shadow: 0 0 0 0.15rem rgba(106, 75, 195, 0.25);
+}
+
+.editButtons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btnEditSave {
+  flex: 1;
+  background: #6a4bc3;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.25s ease;
+}
+
+.btnEditSave:hover {
+  background: #5839b0;
+  transform: translateY(-2px);
+}
+
+.btnEditCancel {
+  flex: 1;
+  background: #ddd;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.25s ease;
+}
+
+.btnEditCancel:hover {
+  background: #ccc;
+  transform: translateY(-2px);
+}
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modalBox {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 420px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.3s ease;
+}
+
+.btnPassword {
+  background: #6a4bc3;
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  transition: 0.25s ease;
+}
+
+.btnPassword:hover {
+  background: #5839b0;
+  transform: translateY(-2px);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #e8e4ff 25%, #f3f1ff 37%, #e8e4ff 63%);
+  background-size: 400% 100%;
+  animation: skeletonLoading 1.4s ease infinite;
+  border-radius: 8px;
+}
+
+@keyframes skeletonLoading {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}

@@ -1,0 +1,50 @@
+.joinUsTile {
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: all 0.35s ease;
+  }
+  
+  .joinUsTile:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+  }
+  
+  /* صورة داخل التايل */
+  .joinUsTile img {
+    max-width: 80px;
+    margin-bottom: 1rem;
+    transition: transform 0.4s ease;
+  }
+  
+  .joinUsTile:hover img {
+    transform: scale(1.1);
+  }
+  
+  /* العنوان */
+  .joinUsTile h4 {
+    font: 600 22px/140% 'Roboto', sans-serif;
+    color: #1D2026;
+    margin-bottom: 0.6rem;
+    transition: color 0.3s ease;
+  }
+  
+  .joinUsTile:hover h4 {
+    color: #6341af;
+  }
+  
+  /* الوصف */
+  .joinUsTile p {
+    font: 400 15px/160% 'Roboto', sans-serif;
+    color: #4E5566;
+    max-width: 240px;
+    margin: 0 auto;
+    transition: opacity 0.3s ease;
+  }
+  
+  .joinUsTile:hover p {
+    opacity: 0.9;
+  }
+  

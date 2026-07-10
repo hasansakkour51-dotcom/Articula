@@ -1,0 +1,140 @@
+/* Footer.css */
+.bg-purple {
+    background: #5c2d91; 
+  }
+  .bg-beige {
+    background: #e9ddc7;
+  }
+  
+  .footer-link {
+    color:#8C94A3;
+    text-decoration: none;
+  }
+  .footer-link:hover {
+    color: #ffffff;
+    
+  }
+  .storeBtn {
+    border-radius: 12px;
+    padding: 0.8rem 1.2rem;
+    font-family: "Roboto", sans-serif;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .storeBtn .textBlock {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+  }
+  
+  .storeBtn .smallText {
+    font-size: 0.75rem;
+    color: #555; /* نص صغير بلون رمادي */
+  }
+  
+  .storeBtn .mainText {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #000; /* نص بارز */
+  }
+  
+  .storeBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+  
+  .social-link {
+    font-size: 1.2rem;
+  }
+  
+  .logo-feather {
+    font-size: 1.4rem;
+    
+  }
+  .listUnstyled{
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+  .pFooter{
+    color: #242424;
+    font: 500 22px/140% 'Roboto', sans-serif;
+  }
+  .text{
+    color: #8C94A3;
+    font: 400 14px/140% 'Inter', sans-serif;
+  }
+  .btns .btn{
+    color: #B7BAC7;
+    padding-inline: 0.5rem;
+    display: flex;
+    align-items: center;
+    
+    margin-block-end: 1rem;
+    font: 400 10px/140% 'Inter', sans-serif;
+  }
+  .btns .btn span{
+    color: #3B3B3B;
+    font: 500 16px/140% 'Inter', sans-serif;
+    margin: 0 auto;
+  }
+  
+  .social-link {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%; 
+    background-color: #6a4bc3; 
+    color: #fff;
+    font-size: 18px;
+    transition: all 0.3s ease;
+  }
+  .logo-img {
+    height: 40px; 
+    width: auto;
+    object-fit: contain;
+  }
+  
+  .brand-name {
+    font: 700 20px/140% "Inter", sans-serif;
+    color: #1d2026;
+  }
+  
+  .social-link:hover {
+    background-color: #4c3387; 
+    transform: translateY(-3px); 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .social-link:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(106, 75, 195, 0.4);
+  }
+  
+  .btnDarkMode {
+    background: var(--card-bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.25s ease;
+  }
+  
+  .btnDarkMode:hover {
+    background: var(--primary);
+    color: #fff;
+  }
+  
+  
+  @media (max-width: 768px) {
+    .btns .btn{
+      max-width: 200px;
+      padding-inline: 0.3rem;
+    }
+  }

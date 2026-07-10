@@ -1,0 +1,93 @@
+.Articles{
+    background-color: #F3EFFE;
+    width: 100%;
+    margin-block: 5rem;
+    position: relative;
+    padding-block-end: 5rem;
+}
+.articlesGrid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 1.5rem;
+}
+.headingArticles{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 4rem;
+    background-color: #7E54E0;
+    transform: translateY(-2.5rem);
+    -webkit-transform: translateY(-2.5rem);
+    -moz-transform: translateY(-2.5rem);
+    -ms-transform: translateY(-2.5rem);
+    -o-transform: translateY(-2.5rem);
+    border-radius: 0 31px 31px 0;
+    -webkit-border-radius: 0 31px 31px 0;
+    -moz-border-radius: 0 31px 31px 0;
+    -ms-border-radius: 0 31px 31px 0;
+    -o-border-radius: 0 31px 31px 0;
+    max-width: 550px;
+}.headingArticle{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 4rem;
+    background-color: #7E54E0;
+    transform: translateY(-2.5rem);
+    -webkit-transform: translateY(-2.5rem);
+    -moz-transform: translateY(-2.5rem);
+    -ms-transform: translateY(-2.5rem);
+    -o-transform: translateY(-2.5rem);
+    border-radius: 0 31px 31px 0;
+    -webkit-border-radius: 0 31px 31px 0;
+    -moz-border-radius: 0 31px 31px 0;
+    -ms-border-radius: 0 31px 31px 0;
+    -o-border-radius: 0 31px 31px 0;
+    max-width: 550px;
+}
+.headingArticle h4{
+    color: #FFFFFF;
+    font: 500 45px/140% 'Roboto' , sans-serif;
+}
+.headingArticles h4{
+    color: #FFFFFF;
+    font: 500 45px/140% 'Roboto' , sans-serif;
+}
+.viewMore{
+    position: absolute;
+    inset-inline-end: 5rem;
+    inset-block-end: -2rem;
+    padding: 1rem 1.5rem;
+    background-color: #E7DDB5;
+    border-radius: 31px;
+    -webkit-border-radius: 31px;
+    -moz-border-radius: 31px;
+    -ms-border-radius: 31px;
+    -o-border-radius: 31px;
+}
+.viewMore a{
+    text-decoration: none;
+    color: #242424;
+    font: 500 22px/140% 'Roboto' , sans-serif;
+}
+@media (max-width:576px) {
+    .articlesGrid{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr) !important;
+        gap: 1rem;
+    }
+}
+@media (max-width: 768px) {
+    .articlesGrid{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+}
+    @media (max-width: 992px) {
+        .articlesGrid{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+}

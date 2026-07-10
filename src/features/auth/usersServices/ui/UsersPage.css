@@ -1,0 +1,105 @@
+.UsersListHeading {
+  font: 700 32px/140% "Roboto", sans-serif;
+  color: #6341af;
+  position: relative;
+  display: inline-block;
+  padding-block-end: 6px;
+  letter-spacing: 0.5px;
+}
+
+.UsersListHeading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #6341af, #9d85ff);
+  border-radius: 4px;
+  transition: width 0.35s ease;
+}
+
+.UsersListHeading.loaded::after {
+  width: 100%;
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 25px;
+}
+
+.pagination button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #eae6ff;
+  color: #6a4bc3;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+  min-width: 45px;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #6a4bc3;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.pagination button.active {
+  background: #6a4bc3;
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(106, 75, 195, 0.3);
+}
+
+.pagination button:disabled {
+  background: #ddd;
+  color: #999;
+  cursor: not-allowed;
+  transform: none;
+}
+.FiltersWrapper {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.FiltersWrapper select {
+  background-color: #6341af;
+}
+.FiltersWrapper input,
+.FiltersWrapper select {
+  flex: 1;
+  min-width: 180px;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.FiltersWrapper input:focus,
+.FiltersWrapper select:focus {
+  outline: none;
+  border-color: #6341af;
+  background-color: #6341af;
+  box-shadow: 0 0 8px rgba(99, 65, 175, 0.3);
+}
+
+.FiltersWrapper select {
+  cursor: pointer;
+  text-align: center;
+}
+.FiltersWrapper input::placeholder {
+  color: #999;              
+  font: 600 16px/140% 'Inter', sans-serif;         
+  letter-spacing: 0.5px;    
+  transition: color 0.3s ease;
+}
+
+.FiltersWrapper input:focus::placeholder {
+  color: #b3a4e0;           
+}

@@ -1,0 +1,119 @@
+
+
+.BannerAbout {
+    position: relative;
+    padding: 60px 0;
+    background: #f7f8fa; /* خلفية فاتحة وهادئة */
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  
+  .contentBanner {
+    padding: 20px;
+  }
+  
+  .contentBanner p:first-child {
+    color: #6a4bc3; /* بنفسجي هادئ */
+    font: 600 48px/56px 'Inter', sans-serif;
+    margin: 0;
+  }
+  
+  .contentBanner h1 {
+    font: 700 36px/44px 'ٌRoboto', sans-serif;
+    color: #1D2026;
+    margin: 10px 0;
+  }
+  
+  .contentBanner p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #4E5566;
+    max-width: 500px;
+  }
+  
+  .line {
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #6a4bc3; /* نفس اللون الأساسي */
+    border-radius: 2px;
+    margin: 12px 0;
+  }
+  
+  /* الصور */
+  .bannerAboutRight {
+    max-height: 60vh;
+    margin-block: auto 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  }
+  
+  .bannerAboutRight img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    transition: transform 0.4s ease, filter 0.4s ease;
+  }
+  
+  .bannerAboutRight img:hover {
+    transform: scale(1.03);
+    filter: brightness(1.05);
+  }
+  
+  /* Swiper pagination */
+  .swiper-pagination-bullet {
+    background: #aaa !important;
+    opacity: 0.6;
+    transition: all 0.3s ease;
+  }
+  
+  .swiper-pagination-bullet-active {
+    background: #6a4bc3 !important;
+    opacity: 1;
+    transform: scale(1.2);
+  }
+  
+  /* Responsive */
+  @media (max-width: 992px) {
+    .BannerAbout {
+      padding: 40px 20px;
+      text-align: center;
+    }
+  
+    .contentBanner p:first-child {
+      font-size: 36px;
+      line-height: 42px;
+    }
+  
+    .contentBanner h1 {
+      font-size: 28px;
+      line-height: 34px;
+    }
+  
+    .contentBanner p {
+      font-size: 15px;
+    }
+  
+    .bannerAboutRight {
+      margin-top: 30px;
+    }
+  }
+  
+
+@media (min-width: 576px) and (max-width: 768px){
+    .BannerAbout .row{
+        flex-direction: column !important;
+    }
+    .BannerAbout .row .col-lg-6{
+        width: 100%;
+    }
+}
+@media (min-width: 769px) and (max-width: 992px) {
+    .BannerAbout .row{
+        flex-direction: column !important;
+    }
+    .BannerAbout .row .col-lg-6{
+        width: 100%;
+    }
+}

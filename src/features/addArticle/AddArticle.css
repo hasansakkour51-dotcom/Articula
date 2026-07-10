@@ -1,0 +1,236 @@
+.editForm input::placeholder {
+  color: #828282;
+  font: 500 14px/140% "Roboto", sans-serif;
+}
+.editForm textarea::placeholder {
+  color: #828282;
+  font: 500 14px/140% "Roboto", sans-serif;
+}
+.editForm input {
+  padding-block: 0.5rem;
+}
+.radios input {
+  padding: 0 !important;
+}
+.editForm input[type="file"] {
+  border: none;
+}
+.modal-dialog {
+  max-width: 50% !important;
+}
+.form-check-label {
+  margin-left: 10px;
+}
+.add-article-form .form-section {
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #eee;
+}
+
+.input-lg {
+  padding: 12px;
+  font-size: 16px;
+}
+
+.preview-box {
+  text-align: center;
+}
+
+.preview-img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.gallery-preview {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.gallery-thumb {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+}
+
+.options-box {
+  background: #f8f8f8;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.option-item {
+  margin-bottom: 8px;
+}
+
+.submit-btn {
+  background-color: #6341af;
+  border: none;
+  font: 600 18px/140% "Roboto", sans-serif;
+  border-radius: 10px;
+}
+
+.submit-btn:hover {
+  background-color: #6341af;
+}
+.sectionTitle {
+  color: #444;
+  font: 700 24px/140% "Roboto", sans-serif;
+  margin-bottom: 12px;
+}
+
+.option-item .form-check-label {
+  color: #6341af;
+  font: 600 15px/140% "Roboto", sans-serif;
+  transition: color 0.2s ease;
+}
+
+/* Make radio purple */
+.form-check-input[type="radio"] {
+  border-color: #6341af;
+  cursor: pointer;
+}
+
+.form-check-input[type="radio"]:checked {
+  background-color: #6341af;
+  border-color: #6341af;
+}
+
+.form-check-input[type="radio"]:checked + .form-check-label {
+  color: #4b2f8a;
+  font: 700 15px/140% "Roboto", sans-serif;
+}
+
+/* Focus */
+.form-check-input[type="radio"]:focus {
+  box-shadow: 0 0 0 0.2rem rgba(99, 65, 175, 0.4);
+}
+
+/* Hover */
+.form-check-input[type="radio"]:hover {
+  border-color: #6341af;
+}
+
+.sectionTitle {
+  display: inline-block;
+  font: 700 24px/140% "Roboto", sans-serif;
+  color: #212529;
+  position: relative;
+  padding-bottom: 6px;
+}
+
+.sectionTitle::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #6341af;
+  border-radius: 4px;
+}
+
+.formSection {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px;
+  border: 1px solid #e8e8e8;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.formSection label {
+  font: 600 15px/140% "Roboto", sans-serif;
+  color: #444;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.inputLarge,
+.formSection input[type="text"],
+.formSection textarea,
+.formSection .form-control {
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font: 500 15px/140% "Roboto", sans-serif;
+  transition: 0.2s ease;
+}
+
+/* Focus effect */
+.inputLarge:focus,
+.formSection input:focus,
+.formSection textarea:focus,
+.formSection .form-control:focus {
+  border-color: #7e54e0;
+  box-shadow: 0 0 0 3px rgba(126, 84, 224, 0.15);
+  background: #fff;
+}
+
+.formSection textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+/* 
+     FILE INPUT
+      */
+.formSection input[type="file"] {
+  padding: 10px;
+  background: #f3f0ff;
+  border: 1px dashed #7e54e0;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.formSection input[type="file"]:hover {
+  background: #ece4ff;
+}
+
+/* 
+     PREVIEW IMAGE
+    */
+.previewBox {
+  text-align: center;
+}
+
+.previewImage {
+  max-width: 100%;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+/* 
+     GALLERY PREVIEW */
+.galleryPreview {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.galleryThumb {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+}
+
+.submitBtn {
+  background-color: #7e54e0;
+  border: none;
+  font-size: 18px;
+  border-radius: 10px;
+  transition: 0.2s ease;
+}
+
+.submitBtn:hover {
+  background-color: #6a45c7;
+}
+@media (max-width: 1200px) {
+  .modal-dialog {
+    max-width: 100% !important;
+  }
+}

@@ -1,0 +1,68 @@
+.OurBranchesTile {
+    max-height: 500px;
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-block: 1.5rem;
+  }
+  
+  .OurBranchesTile:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.12);
+  }
+  
+  /* العنوان */
+  .OurBranchesTile h5 {
+    padding: 0.8rem 1.2rem;
+    background: linear-gradient(135deg, #7E54E0, #9b7ae8);
+    border-radius: 20px;
+    color: #fff;
+    font: 600 22px/140% 'Roboto', sans-serif;
+    margin: 1rem auto;
+    box-shadow: 0 4px 12px rgba(126, 84, 224, 0.3);
+    transition: transform 0.3s ease;
+  }
+  
+  .OurBranchesTile h5:hover {
+    transform: scale(1.05);
+  }
+  
+
+  .OurBranchesTile img {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin: 1rem 0;
+    transition: transform 0.4s ease, filter 0.4s ease;
+  }
+  
+  .OurBranchesTile img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+  }
+  
+
+  .OurBranchesTile p {
+    padding: 0.8rem 1.2rem;
+    background: #4C3387;
+    border-radius: 20px;
+    color: #fff;
+    font: 500 20px/140% 'Roboto', sans-serif;
+    margin: 1rem auto;
+    opacity: 0.85;
+    box-shadow: 0 4px 12px rgba(76, 51, 135, 0.3);
+    transition: all 0.3s ease;
+  }
+  
+  .OurBranchesTile p:hover {
+    opacity: 1;
+    transform: translateY(-4px);
+  }
+  

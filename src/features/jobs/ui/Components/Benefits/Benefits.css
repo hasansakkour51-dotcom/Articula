@@ -1,0 +1,59 @@
+.benefitsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4.5rem;
+  padding-block: 3.5rem;
+}
+.benefitsHeading {
+  margin-block-end: 3rem;
+  position: relative;
+}
+
+.benefitsHeading h2 {
+  font: 700 36px/140% "Roboto", sans-serif;
+  color: #6341af;
+  margin: 0;
+  position: relative;
+  display: inline-block;
+  padding-block-end: 0.2rem;
+}
+
+
+.benefitsHeading h2::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 70%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(135deg, #7e54e0, #4c3387);
+  border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+  .benefitsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 576px) {
+  .benefitsGrid {
+    grid-template-columns: repeat(1, 1fr) !important;
+  }
+  .Benefits::before {
+    z-index: 1;
+  }
+}
+@media (max-width: 992px) {
+  .benefitsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .Benefits::before {
+    display: none;
+  }
+}
+@media (min-width: 1600px) {
+  .Benefits::before {
+    display: none;
+  }
+}
