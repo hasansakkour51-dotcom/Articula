@@ -59,3 +59,6 @@ Showcases API-driven CRUD with clean, maintainable code.
 Highlights UI/UX skills with responsive, animated design.
 
 Recommended by peers and mentors for professional quality and scalability.
+## 🏅 Recommendation
+[View Recommendation PDF](./docs/Hasan%20Saqour%20Frontend%20Recommendation.pdf)
+
