@@ -1,6 +1,6 @@
 Articula – Articles Management System
 ## 🌐 Live Demo
-[View Articula Website](https://astounding-tiramisu-03f78b.netlify.app/)
+[View Articula Website](https://chipper-tarsier-c8170c.netlify.app/)
 
 📖 Overview
 Articula is a large-scale Articles Management System built with React + Vite, designed with Clean Architecture and Component-Based Design principles. The project demonstrates a complete CRUD workflow integrated with a RESTful API, showcasing professional standards and scalability. This project was recognized and recommended for its quality and architecture.
